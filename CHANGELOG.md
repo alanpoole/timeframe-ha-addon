@@ -1,3 +1,28 @@
+## [2.8.0] - 2026-04-14
+
+### Added
+- Support label-less icons
+
+## [2.7.0] - 2026-04-12
+
+### Fixed
+- Fix Postgres misconfiguration
+
+## [2.6.0] - 2026-04-12
+
+### Fixed
+- Fixed broken docker build
+
+## [2.5.0] - 2026-04-12
+
+### Fixed
+- Fixed broken docker build
+
+## [2.4.0] - 2026-04-12
+
+### Changed
+- Split up repository to only include single-tenant functionality.
+
 ## [2.3.0] - 2026-04-07
 
 ### Fixed
